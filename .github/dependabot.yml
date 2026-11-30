@@ -21,6 +21,7 @@ updates:
           - "eslint-*"
           - "@eslint/*"
           - "globals"
+          - "@typescript-eslint/*"
       stylelint:
         patterns:
           - "stylelint"
